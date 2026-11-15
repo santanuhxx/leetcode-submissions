@@ -8,3 +8,4 @@ class Solution:
                 low =low+1
             else:
                 high=high-1
+        return -1
