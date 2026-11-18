@@ -1,0 +1,10 @@
+class Solution:
+    def check(self, nums: list[int]) -> bool:
+        n = len(nums)
+        drops = 0
+        for i in range(len(nums)):
+            if nums[i]>nums[(i+1)%n]:
+                drops+=1
+            if drops>1:
+                return False
+        return True
