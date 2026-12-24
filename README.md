@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/santanuhxx/leetcode-submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/santanuhxx/leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/santanuhxx/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0682-baseball-game](https://github.com/santanuhxx/leetcode-submissions/tree/master/0682-baseball-game) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/santanuhxx/leetcode-submissions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
 |  |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/santanuhxx/leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/santanuhxx/leetcode-submissions/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/santanuhxx/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -98,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/santanuhxx/leetcode-submissions/tree/master/0009-palindrome-number) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/santanuhxx/leetcode-submissions/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
